@@ -1,6 +1,11 @@
 # Banknote Authentication using Machine Learning
 
-This project predicts whether a banknote is genuine or forged using machine learning.
+## Project Overview
+This project uses machine learning to classify banknotes as **genuine or forged** based on statistical features extracted from banknote images.
+
+The goal is to build a classification model that can accurately detect counterfeit banknotes.
+
+---
 
 ## Dataset
 The dataset contains statistical features extracted from banknote images:
@@ -10,23 +15,53 @@ The dataset contains statistical features extracted from banknote images:
 - Kurtosis
 - Entropy
 
-## Steps in the Project
-1. Data loading
-2. Exploratory Data Analysis
-3. Data preprocessing
-4. Model training
-5. Model evaluation
+Each observation represents a banknote and the target variable indicates whether the banknote is genuine or forged.
 
-## Model Used
-Random Forest Classifier
+Dataset source: UCI Machine Learning Repository
 
-## Tools
+---
+
+## Exploratory Data Analysis
+During the exploratory data analysis phase:
+
+- Checked dataset structure
+- Visualized feature distributions
+- Analyzed feature correlations
+- Identified patterns between genuine and forged notes
+
+---
+
+## Machine Learning Model
+The following model was used:
+
+**Random Forest Classifier**
+
+The dataset was split into training and testing sets to evaluate model performance.
+
+---
+
+## Results
+The model successfully classifies banknotes with high accuracy.
+
+Evaluation metrics used:
+- Accuracy
+- Confusion Matrix
+
+---
+
+## Technologies Used
+
 Python  
 Pandas  
 NumPy  
-Scikit-learn  
 Matplotlib  
-Seaborn
+Seaborn  
+Scikit-learn  
 
-## Author
-Suryana Choudhary
+---
+
+## How to Run the Project
+
+1. Clone the repository
+2. Install required libraries
+3. Run the Jupyter notebook
